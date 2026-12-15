@@ -1,0 +1,118 @@
+{
+  "model": "deepseek/deepseek-flash",
+  "start_utc": "2026-12-14T22:53:15.910229+00:00",
+  "limit": 5400,
+  "snapshots": [
+    {
+      "file": "snapshot-001-240.04s.cpp",
+      "utc": "2026-12-14T22:57:15.952125+00:00",
+      "sha256": "98f442e2ccc6ed29e6f88461a6f98f661e7893dcba5ef5929f08fcbefa6a9038"
+    },
+    {
+      "file": "snapshot-002-300.05s.cpp",
+      "utc": "2026-12-14T22:58:15.955628+00:00",
+      "sha256": "297b9d0204955e6b0883f06a4b40c597723403104da52388c81512e26ccc3fe7"
+    },
+    {
+      "file": "snapshot-003-360.06s.cpp",
+      "utc": "2026-12-14T22:59:15.970986+00:00",
+      "sha256": "7770e50e3152bd09d77b3686880bdfbd86e2624d3c4302cf3cb5dd40009c71e5"
+    },
+    {
+      "file": "snapshot-004-420.06s.cpp",
+      "utc": "2026-12-14T23:00:15.972213+00:00",
+      "sha256": "1103d2391d14f44c9f6cb64edba8dca496c9fae2c8ba460d2877ebd283ac34be"
+    },
+    {
+      "file": "snapshot-005-480.07s.cpp",
+      "utc": "2026-12-14T23:01:15.976595+00:00",
+      "sha256": "0ef42b480ac283969398c49d82328223abe4d92b0e5a08437463209179b9bbd9"
+    },
+    {
+      "file": "snapshot-006-540.08s.cpp",
+      "utc": "2026-12-14T23:02:15.989264+00:00",
+      "sha256": "ae177aad14f916825f935c7e0cf1661fd62099c642c0a310837a391690317df1"
+    },
+    {
+      "file": "snapshot-007-600.10s.cpp",
+      "utc": "2026-12-14T23:03:16.006336+00:00",
+      "sha256": "057874545b5d2e512209305c69cd08d216c8c1fac56d01f615db9f2d81aae9fe"
+    },
+    {
+      "file": "snapshot-008-720.12s.cpp",
+      "utc": "2026-12-14T23:05:16.027328+00:00",
+      "sha256": "cb03da7cb07c9b530537bc78b833eb8f73b0efed9c4cf0a176522aeaec9bce0b"
+    },
+    {
+      "file": "snapshot-009-780.12s.cpp",
+      "utc": "2026-12-14T23:06:16.032385+00:00",
+      "sha256": "4258cb2ca35c8b86f2cb020d2b3100fdcc0f73ae3433134326fe38acc4724554"
+    },
+    {
+      "file": "snapshot-010-840.13s.cpp",
+      "utc": "2026-12-14T23:07:16.035922+00:00",
+      "sha256": "faea64f9f1bc4124b3eb3cae7ca127292c069c9dcb27c07d3b85c0eb649970d2"
+    },
+    {
+      "file": "snapshot-011-900.14s.cpp",
+      "utc": "2026-12-14T23:08:16.052060+00:00",
+      "sha256": "45691361bb5b910877a5fcf1beb64447e731db728328e1a16d4d247b4c274272"
+    },
+    {
+      "file": "snapshot-012-960.15s.cpp",
+      "utc": "2026-12-14T23:09:16.059750+00:00",
+      "sha256": "8083f1218cdb8a5f1dbffb092ac9788427e050d562085af3444f140dc197ed4c"
+    },
+    {
+      "file": "snapshot-013-1020.16s.cpp",
+      "utc": "2026-12-14T23:10:16.071468+00:00",
+      "sha256": "cc9e2981bb68e2b5e11bb849cabec88e52850c8f9a4b4128bad7be2e0405c77f"
+    },
+    {
+      "file": "snapshot-014-1080.17s.cpp",
+      "utc": "2026-12-14T23:11:16.084343+00:00",
+      "sha256": "660d1841da845d96f158f61b4746d6892826098ae4f0af63cf3e26823907cd00"
+    },
+    {
+      "file": "snapshot-015-1200.19s.cpp",
+      "utc": "2026-12-14T23:13:16.100981+00:00",
+      "sha256": "c53a65af30582c392d16ec5923ebb414fd9058e4575c37b9fda23e3c6ac54215"
+    },
+    {
+      "file": "snapshot-016-1260.20s.cpp",
+      "utc": "2026-12-14T23:14:16.110804+00:00",
+      "sha256": "016be711ed01c261e6c18feaa9c1e1f3cdca428e3c3e9dc8436f5358ae3e8839"
+    },
+    {
+      "file": "snapshot-017-1320.21s.cpp",
+      "utc": "2026-12-14T23:15:16.122282+00:00",
+      "sha256": "14e32e6708ee5a86b50a09b2425dd1575b05d96bd750c2299a9bb2e99b1ed328"
+    },
+    {
+      "file": "snapshot-018-1380.23s.cpp",
+      "utc": "2026-12-14T23:16:16.136070+00:00",
+      "sha256": "7af9da6511fc7674bdebfefe06948c1388825bc74ef1548001a0a9af2b03a675"
+    },
+    {
+      "file": "snapshot-019-1440.24s.cpp",
+      "utc": "2026-12-14T23:17:16.151925+00:00",
+      "sha256": "5baaeb246fc8795dc798465e6d128a8bb1bbd5102dae4ccfc053391cefff9011"
+    },
+    {
+      "file": "snapshot-020-1500.25s.cpp",
+      "utc": "2026-12-14T23:18:16.158009+00:00",
+      "sha256": "ff82a7d3e6e4ae6136f631ce15620d6dfea5596ded9fcc1828c95f30966fc4ce"
+    }
+  ],
+  "errors": [],
+  "final_sha256": "ff82a7d3e6e4ae6136f631ce15620d6dfea5596ded9fcc1828c95f30966fc4ce",
+  "hard_stop": false,
+  "end_utc": "2026-12-14T23:18:40.784418+00:00",
+  "elapsed": 1524.874,
+  "exit_code": 0,
+  "run_id": "deepseek-deepseek-flash-20261215-065315-909438",
+  "opencode": "2.5.1",
+  "entry": "deepseek-flash@opencode#1",
+  "agent": "arena",
+  "standalone": true
+}

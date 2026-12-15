@@ -1,0 +1,12 @@
+{
+  "games": {
+    "duel": 36400,
+    "melee": 4800
+  },
+  "incidents": {
+    "timeouts": 0,
+    "errors": 0,
+    "forfeit": 0
+  },
+  "verified": 41200
+}

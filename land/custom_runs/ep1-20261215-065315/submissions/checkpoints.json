@@ -1,0 +1,54 @@
+[
+  {
+    "event": "minute-60",
+    "utc": "2026-12-14T23:53:15.925445+00:00",
+    "players": {
+      "deepseek-flash@opencode#1": {
+        "start": "2026-12-14T22:53:15.910229+00:00",
+        "snapshots": 20,
+        "last": "2026-12-14T23:18:16.158009+00:00",
+        "ended": true,
+        "hard_stop": false,
+        "exit_code": 0,
+        "errors": [],
+        "final": "ff82a7d3e6e4ae6136f631ce15620d6dfea5596ded9fcc1828c95f30966fc4ce"
+      },
+      "gemini-4-neon@opencode#1": {
+        "start": "2026-12-14T22:53:15.911810+00:00",
+        "snapshots": 11,
+        "last": "2026-12-14T23:39:16.324169+00:00",
+        "ended": true,
+        "hard_stop": false,
+        "exit_code": 0,
+        "errors": [],
+        "final": "43665fc1a724a5015dd15b242f6d6125be6945d9b433b69d2486a41a96bc3f79"
+      }
+    }
+  },
+  {
+    "event": "minute-90",
+    "utc": "2026-12-15T00:23:15.922547+00:00",
+    "players": {
+      "deepseek-flash@opencode#1": {
+        "start": "2026-12-14T22:53:15.910229+00:00",
+        "snapshots": 20,
+        "last": "2026-12-14T23:18:16.158009+00:00",
+        "ended": true,
+        "hard_stop": false,
+        "exit_code": 0,
+        "errors": [],
+        "final": "ff82a7d3e6e4ae6136f631ce15620d6dfea5596ded9fcc1828c95f30966fc4ce"
+      },
+      "gemini-4-neon@opencode#1": {
+        "start": "2026-12-14T22:53:15.911810+00:00",
+        "snapshots": 11,
+        "last": "2026-12-14T23:39:16.324169+00:00",
+        "ended": true,
+        "hard_stop": false,
+        "exit_code": 0,
+        "errors": [],
+        "final": "43665fc1a724a5015dd15b242f6d6125be6945d9b433b69d2486a41a96bc3f79"
+      }
+    }
+  }
+]

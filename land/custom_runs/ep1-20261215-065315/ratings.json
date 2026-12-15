@@ -1,0 +1,530 @@
+{
+  "method": "bradley-terry-mle, duel + melee (pairwise), 50/50",
+  "total_raw_best": 96.1187208965255,
+  "renormalized_from_frozen": [],
+  "modes": {
+    "duel": {
+      "games": 36400,
+      "theta_best": 6.1996895955248,
+      "bots": {
+        "anchor-greedy": 0.0,
+        "anchor-random": -4.114516,
+        "anchor-sparring": 5.221359,
+        "deepseek-4.1f@workbuddy#1": -0.18324,
+        "deepseek-flash@opencode#1": 3.498779,
+        "gemini-4-neon@opencode#1": 6.19969,
+        "glm-5.3@workbuddy#1": 0.668599,
+        "gpt-6-astra@codex#1": 4.240715,
+        "gpt-6-sol@codex#1": 3.238819,
+        "kimi-k3@workbuddy#1": 1.282082,
+        "mimo-2.6-pro@zcode#1": 2.855087,
+        "mystery-model@zcode#1": -0.463904,
+        "opus-5.5@claude-code#1": 4.795795,
+        "sonnet-5@claude-code#1": 5.718435
+      }
+    },
+    "melee": {
+      "games": 28800,
+      "theta_best": 1.6858379453336965,
+      "bots": {
+        "anchor-greedy": 0.0,
+        "anchor-random": -3.28212,
+        "anchor-sparring": 1.248531,
+        "deepseek-4.1f@workbuddy#1": -2.148679,
+        "deepseek-flash@opencode#1": 0.995616,
+        "gemini-4-neon@opencode#1": 1.491941,
+        "glm-5.3@workbuddy#1": -0.40768,
+        "gpt-6-astra@codex#1": 1.472738,
+        "gpt-6-sol@codex#1": 0.519063,
+        "kimi-k3@workbuddy#1": 0.245919,
+        "mimo-2.6-pro@zcode#1": 0.163811,
+        "mystery-model@zcode#1": -1.193846,
+        "opus-5.5@claude-code#1": 1.291541,
+        "sonnet-5@claude-code#1": 1.685838
+      }
+    }
+  },
+  "models": {
+    "sonnet-5@claude-code": {
+      "score": 100.0,
+      "score_ci95": [
+        98.8,
+        100.0
+      ],
+      "rank_ci95": [
+        1,
+        2
+      ],
+      "modes": {
+        "duel": {
+          "score": 92.24,
+          "score_ci95": [
+            89.9,
+            93.9
+          ],
+          "theta": 5.7184,
+          "runs": {
+            "sonnet-5@claude-code#1": 5.7184
+          }
+        },
+        "melee": {
+          "score": 100.0,
+          "score_ci95": [
+            100.0,
+            100.0
+          ],
+          "theta": 1.6858,
+          "runs": {
+            "sonnet-5@claude-code#1": 1.6858
+          }
+        }
+      }
+    },
+    "gemini-4-neon@opencode": {
+      "score": 98.06,
+      "score_ci95": [
+        95.1,
+        100.0
+      ],
+      "rank_ci95": [
+        1,
+        2
+      ],
+      "modes": {
+        "duel": {
+          "score": 100.0,
+          "score_ci95": [
+            100.0,
+            100.0
+          ],
+          "theta": 6.1997,
+          "runs": {
+            "gemini-4-neon@opencode#1": 6.1997
+          }
+        },
+        "melee": {
+          "score": 88.5,
+          "score_ci95": [
+            82.9,
+            94.1
+          ],
+          "theta": 1.4919,
+          "runs": {
+            "gemini-4-neon@opencode#1": 1.4919
+          }
+        }
+      }
+    },
+    "anchor-sparring": {
+      "score": 82.34,
+      "score_ci95": [
+        79.2,
+        84.5
+      ],
+      "rank_ci95": null,
+      "modes": {
+        "duel": {
+          "score": 84.22,
+          "score_ci95": [
+            82.4,
+            85.8
+          ],
+          "theta": 5.2214,
+          "runs": {
+            "anchor-sparring": 5.2214
+          }
+        },
+        "melee": {
+          "score": 74.06,
+          "score_ci95": [
+            68.8,
+            78.9
+          ],
+          "theta": 1.2485,
+          "runs": {
+            "anchor-sparring": 1.2485
+          }
+        }
+      }
+    },
+    "gpt-6-astra@codex": {
+      "score": 81.03,
+      "score_ci95": [
+        77.8,
+        83.9
+      ],
+      "rank_ci95": [
+        3,
+        4
+      ],
+      "modes": {
+        "duel": {
+          "score": 68.4,
+          "score_ci95": [
+            66.5,
+            70.0
+          ],
+          "theta": 4.2407,
+          "runs": {
+            "gpt-6-astra@codex#1": 4.2407
+          }
+        },
+        "melee": {
+          "score": 87.36,
+          "score_ci95": [
+            81.6,
+            93.4
+          ],
+          "theta": 1.4727,
+          "runs": {
+            "gpt-6-astra@codex#1": 1.4727
+          }
+        }
+      }
+    },
+    "opus-5.5@claude-code": {
+      "score": 80.09,
+      "score_ci95": [
+        77.3,
+        82.3
+      ],
+      "rank_ci95": [
+        3,
+        4
+      ],
+      "modes": {
+        "duel": {
+          "score": 77.36,
+          "score_ci95": [
+            75.6,
+            79.0
+          ],
+          "theta": 4.7958,
+          "runs": {
+            "opus-5.5@claude-code#1": 4.7958
+          }
+        },
+        "melee": {
+          "score": 76.61,
+          "score_ci95": [
+            71.2,
+            81.3
+          ],
+          "theta": 1.2915,
+          "runs": {
+            "opus-5.5@claude-code#1": 1.2915
+          }
+        }
+      }
+    },
+    "deepseek-flash@opencode": {
+      "score": 60.08,
+      "score_ci95": [
+        57.5,
+        62.8
+      ],
+      "rank_ci95": [
+        5,
+        5
+      ],
+      "modes": {
+        "duel": {
+          "score": 56.43,
+          "score_ci95": [
+            54.3,
+            57.8
+          ],
+          "theta": 3.4988,
+          "runs": {
+            "deepseek-flash@opencode#1": 3.4988
+          }
+        },
+        "melee": {
+          "score": 59.06,
+          "score_ci95": [
+            54.0,
+            64.4
+          ],
+          "theta": 0.9956,
+          "runs": {
+            "deepseek-flash@opencode#1": 0.9956
+          }
+        }
+      }
+    },
+    "gpt-6-sol@codex": {
+      "score": 43.19,
+      "score_ci95": [
+        40.0,
+        45.6
+      ],
+      "rank_ci95": [
+        6,
+        6
+      ],
+      "modes": {
+        "duel": {
+          "score": 52.24,
+          "score_ci95": [
+            50.4,
+            53.9
+          ],
+          "theta": 3.2388,
+          "runs": {
+            "gpt-6-sol@codex#1": 3.2388
+          }
+        },
+        "melee": {
+          "score": 30.79,
+          "score_ci95": [
+            25.4,
+            35.9
+          ],
+          "theta": 0.5191,
+          "runs": {
+            "gpt-6-sol@codex#1": 0.5191
+          }
+        }
+      }
+    },
+    "mimo-2.6-pro@zcode": {
+      "score": 29.01,
+      "score_ci95": [
+        25.7,
+        31.9
+      ],
+      "rank_ci95": [
+        7,
+        7
+      ],
+      "modes": {
+        "duel": {
+          "score": 46.05,
+          "score_ci95": [
+            44.5,
+            47.4
+          ],
+          "theta": 2.8551,
+          "runs": {
+            "mimo-2.6-pro@zcode#1": 2.8551
+          }
+        },
+        "melee": {
+          "score": 9.72,
+          "score_ci95": [
+            3.9,
+            15.4
+          ],
+          "theta": 0.1638,
+          "runs": {
+            "mimo-2.6-pro@zcode#1": 0.1638
+          }
+        }
+      }
+    },
+    "kimi-k3@workbuddy": {
+      "score": 18.35,
+      "score_ci95": [
+        15.4,
+        21.1
+      ],
+      "rank_ci95": [
+        8,
+        8
+      ],
+      "modes": {
+        "duel": {
+          "score": 20.68,
+          "score_ci95": [
+            19.1,
+            22.3
+          ],
+          "theta": 1.2821,
+          "runs": {
+            "kimi-k3@workbuddy#1": 1.2821
+          }
+        },
+        "melee": {
+          "score": 14.59,
+          "score_ci95": [
+            9.4,
+            19.6
+          ],
+          "theta": 0.2459,
+          "runs": {
+            "kimi-k3@workbuddy#1": 0.2459
+          }
+        }
+      }
+    },
+    "glm-5.3@workbuddy": {
+      "score": 5.61,
+      "score_ci95": [
+        4.7,
+        6.5
+      ],
+      "rank_ci95": [
+        9,
+        9
+      ],
+      "modes": {
+        "duel": {
+          "score": 10.78,
+          "score_ci95": [
+            9.0,
+            12.4
+          ],
+          "theta": 0.6686,
+          "runs": {
+            "glm-5.3@workbuddy#1": 0.6686
+          }
+        },
+        "melee": {
+          "score": 0.0,
+          "score_ci95": [
+            0.0,
+            0.0
+          ],
+          "theta": -0.4077,
+          "runs": {
+            "glm-5.3@workbuddy#1": -0.4077
+          }
+        }
+      }
+    },
+    "anchor-greedy": {
+      "score": 0.0,
+      "score_ci95": [
+        0.0,
+        0.0
+      ],
+      "rank_ci95": null,
+      "modes": {
+        "duel": {
+          "score": 0.0,
+          "score_ci95": [
+            0.0,
+            0.0
+          ],
+          "theta": 0.0,
+          "runs": {
+            "anchor-greedy": 0.0
+          }
+        },
+        "melee": {
+          "score": 0.0,
+          "score_ci95": [
+            0.0,
+            0.0
+          ],
+          "theta": 0.0,
+          "runs": {
+            "anchor-greedy": 0.0
+          }
+        }
+      }
+    },
+    "mystery-model@zcode": {
+      "score": 0.0,
+      "score_ci95": [
+        0.0,
+        0.0
+      ],
+      "rank_ci95": [
+        10,
+        10
+      ],
+      "modes": {
+        "duel": {
+          "score": 0.0,
+          "score_ci95": [
+            0.0,
+            0.0
+          ],
+          "theta": -0.4639,
+          "runs": {
+            "mystery-model@zcode#1": -0.4639
+          }
+        },
+        "melee": {
+          "score": 0.0,
+          "score_ci95": [
+            0.0,
+            0.0
+          ],
+          "theta": -1.1938,
+          "runs": {
+            "mystery-model@zcode#1": -1.1938
+          }
+        }
+      }
+    },
+    "deepseek-4.1f@workbuddy": {
+      "score": 0.0,
+      "score_ci95": [
+        0.0,
+        0.0
+      ],
+      "rank_ci95": [
+        11,
+        11
+      ],
+      "modes": {
+        "duel": {
+          "score": 0.0,
+          "score_ci95": [
+            0.0,
+            0.0
+          ],
+          "theta": -0.1832,
+          "runs": {
+            "deepseek-4.1f@workbuddy#1": -0.1832
+          }
+        },
+        "melee": {
+          "score": 0.0,
+          "score_ci95": [
+            0.0,
+            0.0
+          ],
+          "theta": -2.1487,
+          "runs": {
+            "deepseek-4.1f@workbuddy#1": -2.1487
+          }
+        }
+      }
+    },
+    "anchor-random": {
+      "score": 0.0,
+      "score_ci95": [
+        0.0,
+        0.0
+      ],
+      "rank_ci95": null,
+      "modes": {
+        "duel": {
+          "score": 0.0,
+          "score_ci95": [
+            0.0,
+            0.0
+          ],
+          "theta": -4.1145,
+          "runs": {
+            "anchor-random": -4.1145
+          }
+        },
+        "melee": {
+          "score": 0.0,
+          "score_ci95": [
+            0.0,
+            0.0
+          ],
+          "theta": -3.2821,
+          "runs": {
+            "anchor-random": -3.2821
+          }
+        }
+      }
+    }
+  }
+}

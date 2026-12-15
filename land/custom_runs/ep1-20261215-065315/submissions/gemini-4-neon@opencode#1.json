@@ -1,0 +1,73 @@
+{
+  "model": "google-ai-plan/gemini-4-neon",
+  "start_utc": "2026-12-14T22:53:15.911810+00:00",
+  "limit": 5400,
+  "snapshots": [
+    {
+      "file": "snapshot-001-360.04s.cpp",
+      "utc": "2026-12-14T22:59:15.955989+00:00",
+      "sha256": "8a590b35bb060d5c50ea9b8919e8a3c6ea34cbcad03f9f66d8864eb4856514cb"
+    },
+    {
+      "file": "snapshot-002-600.08s.cpp",
+      "utc": "2026-12-14T23:03:15.990335+00:00",
+      "sha256": "9d72c600b19f37ba26d133917b83e59f836d882b007fc591014ff5fbe98e3489"
+    },
+    {
+      "file": "snapshot-003-840.11s.cpp",
+      "utc": "2026-12-14T23:07:16.022368+00:00",
+      "sha256": "56107f9be240815e4a80a80d60f1718b5d98ea509aa70d2d6a81b41638140354"
+    },
+    {
+      "file": "snapshot-004-1020.14s.cpp",
+      "utc": "2026-12-14T23:10:16.055770+00:00",
+      "sha256": "1981ab4fcf772dadac08901104632f4e3bf7c99a88cf33b03dd8062325c6d2d7"
+    },
+    {
+      "file": "snapshot-005-1320.18s.cpp",
+      "utc": "2026-12-14T23:15:16.091295+00:00",
+      "sha256": "2b7bc5656eb3bd5ee02a2b41a65294acbcbf537c0c8721cd16d449ae37c70395"
+    },
+    {
+      "file": "snapshot-006-1500.21s.cpp",
+      "utc": "2026-12-14T23:18:16.126310+00:00",
+      "sha256": "a32de332a7bd7b88cb34579f928f54252aa15cada82675ae9df18051d6a67147"
+    },
+    {
+      "file": "snapshot-007-1680.25s.cpp",
+      "utc": "2026-12-14T23:21:16.164020+00:00",
+      "sha256": "e5b660b05ff7522927978c6e3dc933e2b01a66d087794f207357a305753c2eb3"
+    },
+    {
+      "file": "snapshot-008-1920.29s.cpp",
+      "utc": "2026-12-14T23:25:16.204262+00:00",
+      "sha256": "e37297adc08ed1dd5c552650d0e222c7deebcd111abba13b6b7053fe2e464a9e"
+    },
+    {
+      "file": "snapshot-009-2160.33s.cpp",
+      "utc": "2026-12-14T23:29:16.239343+00:00",
+      "sha256": "5b6f4002b44fe2c8843803545e23b2973b9762d7936b3d2473cbc7b3100c36b2"
+    },
+    {
+      "file": "snapshot-010-2640.40s.cpp",
+      "utc": "2026-12-14T23:37:16.314223+00:00",
+      "sha256": "eabedb3a41f8c93e396799f4bb037324bb5a4d0b8ad0be96b2f4e5f4c2cb8512"
+    },
+    {
+      "file": "snapshot-011-2760.41s.cpp",
+      "utc": "2026-12-14T23:39:16.324169+00:00",
+      "sha256": "43665fc1a724a5015dd15b242f6d6125be6945d9b433b69d2486a41a96bc3f79"
+    }
+  ],
+  "errors": [],
+  "final_sha256": "43665fc1a724a5015dd15b242f6d6125be6945d9b433b69d2486a41a96bc3f79",
+  "hard_stop": false,
+  "end_utc": "2026-12-14T23:40:15.981511+00:00",
+  "elapsed": 2820.069,
+  "exit_code": 0,
+  "run_id": "google-ai-plan-gemini-4-neon-20261215-065315-910971",
+  "opencode": "2.5.1",
+  "entry": "gemini-4-neon@opencode#1",
+  "agent": "arena",
+  "standalone": true
+}

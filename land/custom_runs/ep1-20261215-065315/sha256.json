@@ -1,0 +1,16 @@
+{
+  "anchor-greedy": "7310a5194502bc020d9c510095235419f0ac3a5a28e836c2f22abc238d4cd077",
+  "anchor-random": "f7c862ae4ffe918a18c23240c44583e69026c61a473f408cfc814f56fa38abc1",
+  "anchor-sparring": "ab68a40f4303af4cc3e41a98b9eb4de7ed69d53e8ea4c27a529e62ff7adf1e26",
+  "deepseek-4.1f@workbuddy#1": "bbc25f2c883457813c499b35e4450fe9d56ba2bf58bcd4e0f01bb5429528761b",
+  "deepseek-flash@opencode#1": "ff82a7d3e6e4ae6136f631ce15620d6dfea5596ded9fcc1828c95f30966fc4ce",
+  "gemini-4-neon@opencode#1": "43665fc1a724a5015dd15b242f6d6125be6945d9b433b69d2486a41a96bc3f79",
+  "glm-5.3@workbuddy#1": "b3f0e463a72a29a4fa9fd2769a8488809f61d39bf7f2ff3f53a1feab67b58fc0",
+  "gpt-6-astra@codex#1": "e469cc1bed1f17bb5dfcebf832f9aef8c8ffabe0ad9b9e0053be07eb8935c7bc",
+  "gpt-6-sol@codex#1": "b562e41eb6053570836ddb31c60f98b5ad1904d603392e392664d38b8d6c74f2",
+  "kimi-k3@workbuddy#1": "32a244c4a4f7764fe9d769b4c335a8590f3e814cc6bc4ac9534690efe9cf7e70",
+  "mimo-2.6-pro@zcode#1": "435f21885b58f126f0cfd6ed04fe996fce26f4fcc049db4a652623c73834796d",
+  "mystery-model@zcode#1": "7ba1e08add22b710632eef6fcbdb3fb68332b0b655949d7de59eec92c8404b84",
+  "opus-5.5@claude-code#1": "62ee8ac4033520d98f1db1dd7f0b3de84c7798e6815933a3b0ff25d180578127",
+  "sonnet-5@claude-code#1": "66b55f0a663593b87483f7b740f0e2b8dcf669bf3e1186bd2f7fa6e9211b6b45"
+}
